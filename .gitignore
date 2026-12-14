@@ -1,0 +1,17 @@
+# build outputs
+/PoppyMP.exe
+src/svc/*.exe
+src/ue4ss/*.zip
+release/
+*.zip
+
+# player model packs go in the Releases page, not in git (files over 100 MB / web upload limit)
+Model/
+*.pak
+*.ucas
+*.utoc
+
+# logs and local data
+*.log
+diag_*.txt
+trace.txt
